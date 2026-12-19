@@ -22,6 +22,7 @@ import org.testng.annotations.Test;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import manisaiselenium.TestComponents.BaseTest;
+import manisaiselenium.data.DataReader;
 import manisaiselenium.pageobjects.CartPage;
 import manisaiselenium.pageobjects.CheckoutPage;
 import manisaiselenium.pageobjects.ConfirmationPage;
@@ -145,15 +146,16 @@ public class SubmitOrderTest extends BaseTest {
 	
 	// To verify ZARA COAT 3 is displaying in oders page
 	// Depends on previous test
-	@Test(dependsOnMethods={"submitOrder"})  //1st submitOrder run then only this orderhistroy run 
-     public void OrderHistory() {   // depends on submit order so run this only when submit order pass 
-    	 
-    	 ProductCatalogue productCatalogue=landingpage.loginApplication("manisai17012002@gmail.com","Manisai@17");
-    	OrderPage orderspage= productCatalogue.goToOrdersPage();
-    	// orderspage.VerifyOrderDisplay(productName);
-    	Assert.assertTrue(orderspage.VerifyOrderDisplay(productName));
-     }
-	
+	@Test(dependsOnMethods={"submitOrder"})
+	public void OrderHistory() throws IOException {
+
+	    DataReader reader = new DataReader();
+	    HashMap<String, String> input = reader.getJsonDataToMap().get(0);
+
+	    ProductCatalogue productCatalogue = landingpage.loginApplication(input.get("email"), input.get("password"));
+	    OrderPage orderspage = productCatalogue.goToOrdersPage();
+	    Assert.assertTrue(orderspage.VerifyOrderDisplay(input.get("productName")));
+	}
 	@DataProvider
 	public Object[][] getData() throws IOException {	
 
