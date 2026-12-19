@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: cucumber.TestNGTestRunner
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 19.90 s <<< FAILURE! -- in cucumber.TestNGTestRunner
+cucumber.TestNGTestRunner.runScenario["Positive Test of Submmitting the order", "Error validation"](1) -- Time elapsed: 8.391 s <<< FAILURE!
+java.lang.AssertionError: expected [Incorrect email  password.] but found [Incorrect email or password.]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at manisaiselenium.stepDefinitions.StepDefinitionImpl.message_Is_Displayed(StepDefinitionImpl.java:108)
+	at ✽."Incorrect email  password." message is displayed(file:///C:/Users/ManiSai/eclipse-workspace/SeleniumFrameworkDesign/src/test/java/cucumber/ErrorValidations.feature:10)
+

@@ -1,0 +1,15 @@
+[
+    {
+        "email": "manisai17012002@gmail.com",
+        "password": "Manisai@17",
+        "productName": "ZARA COAT 3"
+    },
+    {
+        "email": "manisaigodishala@gmail.com",
+        "password": "Manisai@1",
+        "productName": "ADIDAS ORIGINAL"
+    }
+]
+
+// we have to create utility which scans this json
+// and convert into HashMap

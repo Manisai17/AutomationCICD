@@ -1,0 +1,8 @@
+manisaiselenium\resources\ExtentReporterNG.class
+manisaiselenium\AbstractComponents\AbstractComponent.class
+manisaiselenium\pageobjects\ConfirmationPage.class
+manisaiselenium\pageobjects\CheckoutPage.class
+manisaiselenium\pageobjects\ProductCatalogue.class
+manisaiselenium\pageobjects\LandingPage.class
+manisaiselenium\pageobjects\OrderPage.class
+manisaiselenium\pageobjects\CartPage.class
