@@ -19,7 +19,7 @@ public class StandALoneTest {
 	public static void main(String[] args) {
 		
 		String productName="ZARA COAT 3";
-
+        //new Comments added 
 		WebDriverManager.chromedriver().setup();
 		WebDriver driver = new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
